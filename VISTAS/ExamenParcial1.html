@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Examen Parcial 1">
+    <title>Examen Parcial 1</title>
+
+    <link rel="stylesheet" href="../PUBLIC/CSS/bootstrap.min.css">
+    
+    <style>
+        body {
+            background: #eef2f7;
+        }
+
+        .form-box {
+            max-width: 500px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        small {
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Examen Parcial 1</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO -->
+    <main class="container mt-5 mb-5">
+
+        <h1 class="text-center mb-3">Formulario de Registro</h1>
+
+        <p class="text-center text-muted mb-4">
+            Ingresa tus datos correctamente. Todos los campos son obligatorios y serán validados.
+        </p>
+
+        <form id="formRegistro" class="form-box">
+
+            <!-- Nombre -->
+            <div class="mb-3">
+                <label for="nombre" class="form-label">Nombre completo:</label>
+                <input 
+                    type="text" 
+                    class="form-control" 
+                    id="nombre" 
+                    placeholder="Ej. Michael Ayala"
+                    pattern="[A-Za-zÁÉÍÓÚáéíóúñÑ\s]{3,}"
+                    title="El nombre solo debe contener letras y espacios."
+                >
+                <small id="errorNombre" class="text-danger"></small>
+            </div>
+
+
+            <!-- Correo -->
+            <div class="mb-3">
+                <label for="correo" class="form-label">Correo electrónico:</label>
+                <input type="email" id="correo" class="form-control" placeholder="michaelayala.ist17dejulio@gmail.com">
+                <small id="errorCorreo" class="text-danger"></small>
+            </div>
+
+            <!-- Edad -->
+            <div class="mb-3">
+                <label for="edad" class="form-label">Edad:</label>
+                <input type="number" id="edad" class="form-control" placeholder="Ej. 25">
+                <small id="errorEdad" class="text-danger"></small>
+            </div>
+
+            <!-- Lenguaje -->
+            <div class="mb-3">
+                <label for="lenguaje" class="form-label">Lenguaje de programación preferido:</label>
+                <select id="lenguaje" class="form-select">
+                    <option value="">Seleccionar...</option>
+                    <option value="Java">Java</option>
+                    <option value="Python">Python</option>
+                    <option value="JavaScript">JavaScript</option>
+                    <option value="C#">C#</option>
+                </select>
+                <small id="errorLenguaje" class="text-danger"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">Registrarse</button>
+        </form>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-light text-center py-4">
+        <p>&copy; 2025. Todos los derechos reservados a Michael Ayala.</p>
+    </footer>
+
+    <script src="../VISTAS/JS/ExamenParcial1.js"></script>
+</body>
+</html>
